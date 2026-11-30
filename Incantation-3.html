@@ -1,18 +1,458 @@
-<!DOCTYPE html>
 
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
 
-    <title>Incantation III</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Incantation III — Chatroom</title>
+
+    <!-- Abril Fatface font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            background-color: white;
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 12px;
+            color: #333333;
+            margin: 0;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        /* CHATROOM LOGO */
+
+        .logo {
+            font-family: 'Abril Fatface', Georgia, serif;
+            font-size: 60px;
+            font-weight: normal;
+            color: #579cba;
+            margin-bottom: 30px;
+            line-height: 1.3;
+        }
+
+        /* LIGHT BLUE HEADER */
+
+        .header {
+            background-color: #80bbd5;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 8px 12px;
+            margin-bottom: 10px;
+        }
+
+        /* CHATROOM DIRECTORY */
+
+        .entry {
+            display: flex;
+            gap: 14px;
+            padding: 10px 8px;
+            align-items: center;
+        }
+
+        /* PHOTOGRAPHS */
+
+        .photo {
+            width: 150px;
+            height: 100px;
+            flex-shrink: 0;
+            background: linear-gradient(
+                130deg, #d8edf7, #9bcde4
+            );
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 11px;
+            color: #527b90;
+            overflow: hidden;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* CHATROOM DESCRIPTIONS */
+
+        .description {
+            flex: 1;
+        }
+
+        .category {
+            font-size: 11px;
+            color: #6698ae;
+            margin-bottom: 3px;
+        }
+
+        a {
+            color: #184965;
+            text-decoration: underline;
+        }
+
+        .room-name {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #80bbd5;
+        }
+
+        p {
+            margin: 6px 0;
+            line-height: 1.5;
+        }
+
+        .enter {
+            font-size: 10px;
+            color: #6698ae;
+        }
+
+        /* INDIVIDUAL CHATROOMS */
+
+        .room {
+            display: none;
+        }
+
+        .room:target {
+            display: block;
+        }
+
+        .container:has(.room:target) #home {
+            display: none;
+        }
+
+        /* VIDEO AND MUSIC */
+
+        .video-container {
+            background-color: #141c24;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #b0d5e8;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        video {
+            width: 100%;
+            max-height: 600px;
+        }
+
+        audio {
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 12px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            color: #7293a2;
+            font-size: 10px;
+            margin-top: 30px;
+        }
+
+        /* MOBILE LAYOUT */
+
+        @media (max-width: 500px) {
+
+            body {
+                padding: 15px;
+            }
+
+            .logo {
+                font-size: 42px;
+            }
+
+            .photo {
+                width: 105px;
+                height: 100px;
+            }
+
+            .entry {
+                gap: 10px;
+                padding: 12px 0;
+            }
+
+        }
+
+    </style>
 
 </head>
 
 <body>
 
-    <h1>Incantation III</h1>
+<div class="container">
 
-    <a href="Incantations.html">Back to Incantations</a>
+    <!-- CHATROOM LOGO -->
+
+    <div class="logo">
+        Chatroom
+    </div>
+
+
+    <!-- MAIN CHATROOM DIRECTORY -->
+
+    <section id="home">
+
+        <div class="header">Chatrooms</div>
+
+
+        <!-- CONFESSION ROOM -->
+
+        <div class="entry">
+
+            <div class="photo">
+
+                Photograph<br>coming soon
+
+                <!--
+                <img src="chatroom_images/confession.jpg"
+                     alt="Confession Room">
+                -->
+
+            </div>
+
+            <div class="description">
+
+                <div class="category">Confessions</div>
+
+                <a class="room-name" href="#confession">
+                    Confession Room
+                </a>
+
+                <p>
+                    Did you hire the hottest guy on TaskRabbit
+                    to drill something in your apartment?
+                    Just confess, and God will erase your sins.
+                </p>
+
+                <a class="enter" href="#confession">
+                    ♟ Enter chatroom
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- USA ROOM -->
+
+        <div class="entry">
+
+            <div class="photo">
+
+                Photograph<br>coming soon
+
+                <!--
+                <img src="chatroom_images/usa.jpg"
+                     alt="USA Room">
+                -->
+
+            </div>
+
+            <div class="description">
+
+                <div class="category">
+                    Countries &amp; Regions
+                </div>
+
+                <a class="room-name" href="#usa">
+                    USA Room
+                </a>
+
+                <p>
+                    Do you always drink Coca-Cola or Diet Coke?
+                    Did you move out of your parents' house
+                    when you were a teenager?
+                </p>
+
+                <a class="enter" href="#usa">
+                    ♟ Enter chatroom
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- SPANISH ROOM -->
+
+        <div class="entry">
+
+            <div class="photo">
+
+                Photograph<br>coming soon
+
+                <!--
+                <img src="chatroom_images/spanish.jpg"
+                     alt="Spanish Room">
+                -->
+
+            </div>
+
+            <div class="description">
+
+                <div class="category">Languages</div>
+
+                <a class="room-name" href="#spanish">
+                    Spanish Room
+                </a>
+
+                <p>
+                    Buenos días, Latinoamérica.
+                    Y al resto del mundo, supongo que hola.
+                </p>
+
+                <a class="enter" href="#spanish">
+                    ♟ Enter chatroom
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INSIDE CONFESSION ROOM -->
+
+    <section id="confession" class="room">
+
+        <div class="header">Confession Room</div>
+
+        <div class="video-container">
+
+            Video loop + music<br>
+            Media coming soon
+
+            <!--
+            <video autoplay loop muted playsinline controls>
+                <source src="chatroom_videos/confession.mp4"
+                        type="video/mp4">
+            </video>
+            -->
+
+        </div>
+
+        <!--
+        <audio controls loop>
+            <source src="chatroom_music/confession.mp3"
+                    type="audio/mpeg">
+        </audio>
+        -->
+
+        <a class="back" href="#home">
+            « Back to Chatrooms
+        </a>
+
+    </section>
+
+
+    <!-- INSIDE USA ROOM -->
+
+    <section id="usa" class="room">
+
+        <div class="header">USA Room</div>
+
+        <div class="video-container">
+
+            Video loop + music<br>
+            Media coming soon
+
+            <!--
+            <video autoplay loop muted playsinline controls>
+                <source src="chatroom_videos/usa.mp4"
+                        type="video/mp4">
+            </video>
+            -->
+
+        </div>
+
+        <!--
+        <audio controls loop>
+            <source src="chatroom_music/usa.mp3"
+                    type="audio/mpeg">
+        </audio>
+        -->
+
+        <a class="back" href="#home">
+            « Back to Chatrooms
+        </a>
+
+    </section>
+
+
+    <!-- INSIDE SPANISH ROOM -->
+
+    <section id="spanish" class="room">
+
+        <div class="header">Spanish Room</div>
+
+        <div class="video-container">
+
+            Video loop + music<br>
+            Media coming soon
+
+            <!--
+            <video autoplay loop muted playsinline controls>
+                <source src="chatroom_videos/spanish.mp4"
+                        type="video/mp4">
+            </video>
+            -->
+
+        </div>
+
+        <!--
+        <audio controls loop>
+            <source src="chatroom_music/spanish.mp3"
+                    type="audio/mpeg">
+        </audio>
+        -->
+
+        <a class="back" href="#home">
+            « Back to Chatrooms
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        Incantation III · Chatroom
+
+        <br><br>
+
+        <a href="Incantations.html">
+            « Back to Incantations
+        </a>
+
+    </footer>
+
+</div>
 
 </body>
 
