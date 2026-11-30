@@ -5,11 +5,12 @@ h1 {
   color: #9EB9D4;
   margin-top: 10px;
 }
-h2 .sections {
+p .sections {
   margin-top: 10px;
 }
-p h2{
+p {
   color: #000000;
+  size: 20px;
 }
 a {
   color: inherit;
