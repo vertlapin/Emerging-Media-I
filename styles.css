@@ -5,6 +5,9 @@ h1 {
   color: #9EB9D4;
   margin-top: 10px;
 }
+div #words {
+  text-align: left;
+}
 p .sections {
   margin-top: 10px;
 }
