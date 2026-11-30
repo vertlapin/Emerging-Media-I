@@ -5,7 +5,10 @@ h1 {
   color: #9EB9D4;
   margin-top: 10px;
 }
-p {
+h2 .sections {
+  margin-top: 10px;
+}
+p h2{
   color: #000000;
 }
 a {
