@@ -11,6 +11,7 @@ p .sections {
 p {
   color: #000000;
   size: 20px;
+  text-align: left;
 }
 a {
   color: inherit;
